@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="Passive Seismic logo" width="220">
+</p>
+
 # Passive Seismic
 
 Passive and time-lapse seismic research code from the CEG group at Curtin University.
