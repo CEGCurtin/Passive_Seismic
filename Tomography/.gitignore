@@ -1,0 +1,22 @@
+# MATLAB autosave backups
+*.asv
+*.asv.bak
+
+# Tests (now consolidated under tomo25d_c1/tests/, scripts + their jobs/ output)
+tests/
+
+# Python
+__pycache__/
+*.pyc
+PythonEnv/
+
+# All per-run job logs, local-only: Tomography.exe's hardcoded log.txt
+# (straight engine; opened with fopen(..., "at") so it only ever grows --
+# already exceeded GitHub's 50MB recommended file-size limit at 93.68MB)
+# and MATLAB's diary() logs (log_matlab.txt/log_tomo.txt). Matches at any
+# depth, so it covers jobs/tomo_TTfull<engineTag>/log*.txt for every engine.
+log*.txt
+
+# OS cruft
+.DS_Store
+Thumbs.db
