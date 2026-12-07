@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Passive Seismic logo" width="220">
+  <img src="assets/logo.png" alt="Passive Seismic logo" width="620">
 </p>
 
 # Passive Seismic
