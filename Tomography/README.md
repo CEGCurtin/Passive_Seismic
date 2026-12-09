@@ -155,4 +155,4 @@ Set `tomoEngine` in the test to try each engine. Output goes to the gitignored `
 
 ## License
 
-No license has been set for this repository yet. Until one is added, all rights are reserved by the author.
+Released under the [MIT License](../LICENSE). The Tomo2D source and `Tomography.exe` in [`Solver_Tomo_RP/`](tomo25d_c1/Solver_Tomo_RP/) are third-party work by Roman Pevzner and are not covered by this license.
