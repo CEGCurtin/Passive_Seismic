@@ -1,0 +1,5 @@
+numpy
+segyio
+scipy
+h5py
+matplotlib

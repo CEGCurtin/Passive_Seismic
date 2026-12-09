@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+/detected_events/
+/located_events.csv
+/traveltimes_*.h5
+/traveltimes_*.png
+
+# Local release planning notes
+/roadmap.txt
+/separate_example_rm.txt
